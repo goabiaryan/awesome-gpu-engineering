@@ -98,6 +98,7 @@
 - **[GPGPU-Sim](https://github.com/gpgpu-sim/gpgpu-sim)**, **[Accel-Sim](https://accel-sim.github.io/)** — GPU simulation frameworks.
 - **[Ingero](https://github.com/ingero-io/ingero)** — eBPF-based GPU causal observability agent. Traces CUDA Runtime/Driver APIs and host kernel events to build causal chains explaining GPU latency. <2% overhead, production-safe.
 - **Perfetto**, **Nsight UI** — Visual profilers for tracing GPU workloads.
+- **[syncsan](https://github.com/ShreshthRajan/syncsan)** — Race detector for kernels that synchronize between thread blocks (megakernels, persistent kernels, TMA pipelines), checked against the PTX memory model. Runs unmodified binaries under NVBit.
 
 ### Learning Tools
 
@@ -106,6 +107,7 @@
 - **[GPU MODE Discord](https://discord.gg/FnjEVAhW)**
 - **[GPU Glossary](https://modal.com/gpu-glossary)** - A dictionary of terms related to programming GPUs
 - **[Mojo🔥 GPU Puzzles](https://puzzles.modular.com)**
+- **[PTX Puzzles](https://github.com/ShreshthRajan/ptx-puzzles)** - 12 cross-block synchronization bugs from real kernels to fix under the PTX memory model, graded by a race detector, on Colab's free T4
 
 
 ## 🧑‍🔬 GPU for AI & ML
