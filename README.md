@@ -106,6 +106,7 @@
 - **[GPU MODE Discord](https://discord.gg/FnjEVAhW)**
 - **[GPU Glossary](https://modal.com/gpu-glossary)** - A dictionary of terms related to programming GPUs
 - **[Mojo🔥 GPU Puzzles](https://puzzles.modular.com)**
+- **[CloudGPU GPU VRAM Calculator](https://cloudgpu.app/gpu-vram-calculator?utm_source=github&utm_medium=github&utm_campaign=v4)** - Interactive VRAM calculator for 100 open-weight LLMs breaking down weights, per-token KV cache from model config, runtime overhead, and LoRA/QLoRA/full fine-tuning memory.
 
 
 ## 🧑‍🔬 GPU for AI & ML
