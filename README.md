@@ -74,6 +74,7 @@
 - [MIT 6.5940: TinyML and Efficient Deep Learning Computing](https://hanlab.mit.edu/courses/2024-fall-65940)
 - [GPU MODE video lecture series](https://www.youtube.com/@GPUMODE/videos)
 - [Red Hat vLLM Office Hours video series](https://www.youtube.com/playlist?list=PLbMP1JcGBmSHxp4-lubU5WYmJ9YgAQcf3)
+- [Hands-On Inference Engineering](https://www.systemdesign.academy/inference-engineering) (paid course) - Serving LLMs with vLLM on a rented GPU, with measured labs on memory bandwidth and the roofline, a first Triton kernel, KV cache sizing, batching, quantization and tensor parallelism
 - [The courses of the Programming Massively Parallel Processors book's authors](https://www.youtube.com/@pmpp-book/playlists)
 
 
