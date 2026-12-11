@@ -99,6 +99,7 @@
 - **[GPGPU-Sim](https://github.com/gpgpu-sim/gpgpu-sim)**, **[Accel-Sim](https://accel-sim.github.io/)** — GPU simulation frameworks.
 - **[Ingero](https://github.com/ingero-io/ingero)** — eBPF-based GPU causal observability agent. Traces CUDA Runtime/Driver APIs and host kernel events to build causal chains explaining GPU latency. <2% overhead, production-safe.
 - **Perfetto**, **Nsight UI** — Visual profilers for tracing GPU workloads.
+- **[HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor)** - self-hosted dashboard for a home lab or local AI rig: per-process GPU usage, VRAM held by each model, power draw and energy cost, tokens/sec and decoded throttle reasons, collected over SSH with no agent installed on the remote. One Docker container, MIT.
 
 ### Learning Tools
 
