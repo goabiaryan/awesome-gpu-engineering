@@ -116,6 +116,7 @@
 - **TensorFlow XLA Compiler** — Ahead-of-time GPU graph compilation.
 - **FlashAttention**, **FlashConv** — Kernel optimization techniques for transformers.
 - **DeepSpeed**, **FSDP**, **Megatron-LM** — Distributed training systems.
+- **[NoctHost Ollama GPU benchmark](https://nocthost.com/gpu-llm-speed)** - Measured token generation rates on RTX 4000 Ada and L4, with methodology and downloadable CSV data.
 
 ## 🧱 GPU Systems Design Topics For Interview Prep
 
