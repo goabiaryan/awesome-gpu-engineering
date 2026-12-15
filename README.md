@@ -116,6 +116,7 @@
 - **TensorFlow XLA Compiler** — Ahead-of-time GPU graph compilation.
 - **FlashAttention**, **FlashConv** — Kernel optimization techniques for transformers.
 - **DeepSpeed**, **FSDP**, **Megatron-LM** — Distributed training systems.
+- **[Rapid-MLX](https://github.com/raullenchai/Rapid-MLX)** — LLM inference server for Apple Silicon GPUs, built on MLX with custom Metal kernels for attention, KV-cache quantization, and fused decode.
 
 ## 🧱 GPU Systems Design Topics For Interview Prep
 
