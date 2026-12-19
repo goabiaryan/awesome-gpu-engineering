@@ -90,6 +90,7 @@
 - *[A Survey of Multi-Tenant Deep Learning Inference on GPU](https://arxiv.org/abs/2203.09040)*
 - *[Efficient Performance-Aware GPU Sharing with Compatibility and Isolation through Kernel Space Interception](https://www.youtube.com/watch?v=e54BVwcdJ4Y)*
 - *[What happens when you run a CUDA kernel](https://blog.doubleword.ai/what-happens-when-you-run-a-cuda-kernel)* - Fergus Finn
+- *[Kueue vs Volcano vs KAI Scheduler for GPU scheduling on Kubernetes](https://justrunme.com/guides/kueue-vs-volcano-vs-kai/)* - Andrey Lesnikov
 
 
 ## 🧰 Tools and Utilities
