@@ -99,6 +99,7 @@
 - **[GPGPU-Sim](https://github.com/gpgpu-sim/gpgpu-sim)**, **[Accel-Sim](https://accel-sim.github.io/)** — GPU simulation frameworks.
 - **[Ingero](https://github.com/ingero-io/ingero)** — eBPF-based GPU causal observability agent. Traces CUDA Runtime/Driver APIs and host kernel events to build causal chains explaining GPU latency. <2% overhead, production-safe.
 - **Perfetto**, **Nsight UI** — Visual profilers for tracing GPU workloads.
+- **[ROCm GFX Matrix](https://rocm-matrix.veribulletin.com/)** — Automated AMD Radeon & Ryzen APU `gfx` compatibility index (`gfx803`–`gfx1201`) tracking native support, `HSA_OVERRIDE_GFX_VERSION` overrides, Vulkan fallbacks, and regressions across ROCm, TheRock, PyTorch, vLLM, and Ollama (with public JSON API and RSS/Atom feeds).
 
 ### Learning Tools
 
