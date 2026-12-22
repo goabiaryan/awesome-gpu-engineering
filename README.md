@@ -54,6 +54,7 @@
 - **[vLLM](https://github.com/vllm-project/vllm)** - Inference and serving engine for LLMs
 - **[Hugging Face Accelerate](https://github.com/huggingface/accelerate)** - Simplify abstractions for distributed training
 - **[SGLang](https://github.com/sgl-project/sglang)**
+- **[Jetson Thor DFlash2 replay benchmark](https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md)** — Compares stock SGLang with accepted-prefix state replay on a hybrid model, with paired greedy outputs and verification counts.
 - **[Prime Intellect](https://github.com/PrimeIntellect-ai/prime-cli)**
 - **[TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM)**
 - **[TGI by Hugging Face](https://huggingface.co/docs/text-generation-inference/en/index)**
