@@ -24,6 +24,7 @@
 - **[Kompute](github.com/komputeproject/kompute)** — Higher level general purpose GPU compute framework built on Vulkan.
 - **[Metal Performance Shaders](https://developer.apple.com/metal/)** — Apple’s GPU framework.
 - **[Mojo🔥](https://mojolang.org)** - Write like Python, run like C++.
+- **[Faber](https://faberlang.org/domains/compute/)** — Open-core, statically typed language whose typed kernels compile from one `.fab` source to Apple Metal and NVIDIA PTX, without `nvcc` or the CUDA SDK ([code](https://github.com/faberlang/faber)).
 
 
 ## 🧩 Optimization and Performance
