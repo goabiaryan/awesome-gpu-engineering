@@ -24,6 +24,7 @@
 - **[Kompute](github.com/komputeproject/kompute)** — Higher level general purpose GPU compute framework built on Vulkan.
 - **[Metal Performance Shaders](https://developer.apple.com/metal/)** — Apple’s GPU framework.
 - **[Mojo🔥](https://mojolang.org)** - Write like Python, run like C++.
+- **[Tbench Zero](https://github.com/Tbench-AI/zero)** - Z3-verified GPU kernel language compiling to zero-dependency NVIDIA CUDA, AMD ROCm HIP, and CPU C11.
 
 
 ## 🧩 Optimization and Performance
