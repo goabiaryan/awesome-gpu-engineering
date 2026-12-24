@@ -96,6 +96,7 @@
 
 - **nvprof**, **nvvp**, **Nsight Systems / Compute** — NVIDIA profiling tools.
 - **cuda-memcheck**, **compute-sanitizer** — Memory and correctness tools.
+- **[gpuemu](https://github.com/skelf-labs/gpuemu)** — Catches CUDA and Triton kernels that compute the wrong answer without crashing: fuzzes operator-aware shapes against an fp64 CPU reference and replays each failure from its seed.
 - **[GPGPU-Sim](https://github.com/gpgpu-sim/gpgpu-sim)**, **[Accel-Sim](https://accel-sim.github.io/)** — GPU simulation frameworks.
 - **[Ingero](https://github.com/ingero-io/ingero)** — eBPF-based GPU causal observability agent. Traces CUDA Runtime/Driver APIs and host kernel events to build causal chains explaining GPU latency. <2% overhead, production-safe.
 - **Perfetto**, **Nsight UI** — Visual profilers for tracing GPU workloads.
