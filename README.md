@@ -99,6 +99,7 @@
 - **[GPGPU-Sim](https://github.com/gpgpu-sim/gpgpu-sim)**, **[Accel-Sim](https://accel-sim.github.io/)** — GPU simulation frameworks.
 - **[Ingero](https://github.com/ingero-io/ingero)** — eBPF-based GPU causal observability agent. Traces CUDA Runtime/Driver APIs and host kernel events to build causal chains explaining GPU latency. <2% overhead, production-safe.
 - **Perfetto**, **Nsight UI** — Visual profilers for tracing GPU workloads.
+- **[llm-serving-gpu-benchmarks](https://github.com/founden-bot/llm-serving-gpu-benchmarks)** - Open-source vLLM GPU serving benchmark harness & CC BY 4.0 dataset (95 hardware-timed runs across RTX 4090, RTX 5090, RTX PRO 6000, A100 80GB, and H100 SXM from 1 to 256 concurrent users, measuring tok/s, TTFT, and KV-cache saturation).
 
 ### Learning Tools
 
