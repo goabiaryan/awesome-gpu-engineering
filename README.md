@@ -36,6 +36,7 @@
 - **[OpenAI Triton](https://triton-lang.org/)** — Python DSL for writing high-performance GPU kernels.
 - **[Helion](https://helionlang.com)** - A Python-embedded DSL that makes it easy to write fast, scalable ML kernels with minimal boilerplate.
 - **[Roofline Model](https://jax-ml.github.io/scaling-book/)** — Analytical model to reason about compute/memory bottlenecks.
+- **[kernelmeter](https://github.com/nuemaan/kernelmeter)** — Roofline benchmarking with correctness checks, occupancy calculator, and GPU comparison from spec-sheet-tested data.
 
 
 ## 🧠 Architecture and Low-Level Design
@@ -98,8 +99,9 @@
 - **cuda-memcheck**, **compute-sanitizer** — Memory and correctness tools.
 - **[GPGPU-Sim](https://github.com/gpgpu-sim/gpgpu-sim)**, **[Accel-Sim](https://accel-sim.github.io/)** — GPU simulation frameworks.
 - **[Ingero](https://github.com/ingero-io/ingero)** — eBPF-based GPU causal observability agent. Traces CUDA Runtime/Driver APIs and host kernel events to build causal chains explaining GPU latency. <2% overhead, production-safe.
+- **[flameox](https://github.com/morluto/flameox)** — Profiling and optimization toolkit for agents that coordinates PyTorch Profiler and Nsight Systems evidence to investigate GPU kernels and inference workloads.
 - **Perfetto**, **Nsight UI** — Visual profilers for tracing GPU workloads.
-- **[llm-serving-gpu-benchmarks](https://github.com/founden-bot/llm-serving-gpu-benchmarks)** - Open-source vLLM GPU serving benchmark harness & CC BY 4.0 dataset (95 hardware-timed runs across RTX 4090, RTX 5090, RTX PRO 6000, A100 80GB, and H100 SXM from 1 to 256 concurrent users, measuring tok/s, TTFT, and KV-cache saturation).
+- **[hwcheck](https://github.com/VoltageGPU/hwcheck)** — Read-only bash check that a rented NVIDIA GPU machine matches its listing (model, count, VRAM, CPU, RAM, disk), plus a 10-minute acceptance test for 8-GPU nodes (NVLink topology, P2P, NCCL all-reduce, load, ECC, Xid).
 
 ### Learning Tools
 
@@ -108,6 +110,7 @@
 - **[GPU MODE Discord](https://discord.gg/FnjEVAhW)**
 - **[GPU Glossary](https://modal.com/gpu-glossary)** - A dictionary of terms related to programming GPUs
 - **[Mojo🔥 GPU Puzzles](https://puzzles.modular.com)**
+- **[PixelBank GPU Programming](https://pixelbank.dev/collections/gpu-programming/triton-programming)** - Triton and Numba CUDA kernel problems graded on real GPUs (16 free, rest paid)
 
 
 ## 🧑‍🔬 GPU for AI & ML
@@ -117,6 +120,7 @@
 - **TensorFlow XLA Compiler** — Ahead-of-time GPU graph compilation.
 - **FlashAttention**, **FlashConv** — Kernel optimization techniques for transformers.
 - **DeepSpeed**, **FSDP**, **Megatron-LM** — Distributed training systems.
+- **[NoctHost Ollama GPU benchmark](https://nocthost.com/gpu-llm-speed)** - Measured token generation rates on RTX 4000 Ada and L4, with methodology and downloadable CSV data.
 
 ## 🧱 GPU Systems Design Topics For Interview Prep
 
