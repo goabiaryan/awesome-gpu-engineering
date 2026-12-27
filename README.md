@@ -102,6 +102,7 @@
 - **[flameox](https://github.com/morluto/flameox)** — Profiling and optimization toolkit for agents that coordinates PyTorch Profiler and Nsight Systems evidence to investigate GPU kernels and inference workloads.
 - **Perfetto**, **Nsight UI** — Visual profilers for tracing GPU workloads.
 - **[hwcheck](https://github.com/VoltageGPU/hwcheck)** — Read-only bash check that a rented NVIDIA GPU machine matches its listing (model, count, VRAM, CPU, RAM, disk), plus a 10-minute acceptance test for 8-GPU nodes (NVLink topology, P2P, NCCL all-reduce, load, ECC, Xid).
+- **[open-vgpu](https://github.com/nodus-compute/open-vgpu)** — Apache-2.0 zero-CUDA-header C11 GPU virtualization shim (`libopenvgpu.so`, +0.08% kernel launch overhead, exact `cuMemGetInfo`/NVML virtualization, drop-in HAMi-core env compat), Go Kubernetes Device Plugin + DRA driver, Helm chart, and native Rust CLI. Verified across Ampere, Ada, Hopper, and Blackwell.
 
 ### Learning Tools
 
