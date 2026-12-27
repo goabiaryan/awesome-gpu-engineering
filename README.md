@@ -101,6 +101,7 @@
 - **[Ingero](https://github.com/ingero-io/ingero)** — eBPF-based GPU causal observability agent. Traces CUDA Runtime/Driver APIs and host kernel events to build causal chains explaining GPU latency. <2% overhead, production-safe.
 - **[flameox](https://github.com/morluto/flameox)** — Profiling and optimization toolkit for agents that coordinates PyTorch Profiler and Nsight Systems evidence to investigate GPU kernels and inference workloads.
 - **Perfetto**, **Nsight UI** — Visual profilers for tracing GPU workloads.
+- **[hwcheck](https://github.com/VoltageGPU/hwcheck)** — Read-only bash check that a rented NVIDIA GPU machine matches its listing (model, count, VRAM, CPU, RAM, disk), plus a 10-minute acceptance test for 8-GPU nodes (NVLink topology, P2P, NCCL all-reduce, load, ECC, Xid).
 
 ### Learning Tools
 
