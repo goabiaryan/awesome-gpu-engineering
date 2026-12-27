@@ -102,6 +102,7 @@
 - **[flameox](https://github.com/morluto/flameox)** — Profiling and optimization toolkit for agents that coordinates PyTorch Profiler and Nsight Systems evidence to investigate GPU kernels and inference workloads.
 - **Perfetto**, **Nsight UI** — Visual profilers for tracing GPU workloads.
 - **[hwcheck](https://github.com/VoltageGPU/hwcheck)** — Read-only bash check that a rented NVIDIA GPU machine matches its listing (model, count, VRAM, CPU, RAM, disk), plus a 10-minute acceptance test for 8-GPU nodes (NVLink topology, P2P, NCCL all-reduce, load, ECC, Xid).
+- **[gpu-cluster-health-check](https://github.com/mshew001/gpu-cluster-health-check)** - Bash health check for NVIDIA GPU nodes covering GPU count, ECC and row remapping, PCIe link width, temperature, persistence mode, and Xid errors in the kernel log, with an Xid cheat sheet and starter Prometheus alert rules.
 
 ### Learning Tools
 
