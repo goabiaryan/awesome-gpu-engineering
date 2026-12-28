@@ -24,6 +24,7 @@
 - **[Kompute](github.com/komputeproject/kompute)** — Higher level general purpose GPU compute framework built on Vulkan.
 - **[Metal Performance Shaders](https://developer.apple.com/metal/)** — Apple’s GPU framework.
 - **[Mojo🔥](https://mojolang.org)** - Write like Python, run like C++.
+- **[AMDA](https://github.com/cleett/amda)** — Clean-room CUDA-compatible runtime and compiler that runs unmodified CUDA binaries on AMD GPUs without ROCm.
 
 
 ## 🧩 Optimization and Performance
