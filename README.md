@@ -121,6 +121,7 @@
 - **FlashAttention**, **FlashConv** — Kernel optimization techniques for transformers.
 - **DeepSpeed**, **FSDP**, **Megatron-LM** — Distributed training systems.
 - **[NoctHost Ollama GPU benchmark](https://nocthost.com/gpu-llm-speed)** - Measured token generation rates on RTX 4000 Ada and L4, with methodology and downloadable CSV data.
+- **[LLM VRAM & NVIDIA GB10 Benchmarks](https://github.com/xiaobaiworld/llm-vram-benchmarks)** - Open MIT dataset and CI-verified llama-bench telemetry for 7 GGUF models on NVIDIA DGX Spark GB10 (119 GiB unified memory), with HTTP 206 GGUF header validation and interactive VRAM estimator at [vram.shellnav.com](https://vram.shellnav.com/gb10-small-model-benchmarks).
 
 ## 🧱 GPU Systems Design Topics For Interview Prep
 
