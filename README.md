@@ -121,6 +121,7 @@
 - **FlashAttention**, **FlashConv** — Kernel optimization techniques for transformers.
 - **DeepSpeed**, **FSDP**, **Megatron-LM** — Distributed training systems.
 - **[NoctHost Ollama GPU benchmark](https://nocthost.com/gpu-llm-speed)** - Measured token generation rates on RTX 4000 Ada and L4, with methodology and downloadable CSV data.
+- **[pascal-mt-sm61](https://github.com/omnidocai/pascal-mt-sm61)** - Pascal (`sm_61`) CUDA/DP4A INT8 inference engines & cross-GPU decode benchmarks reaching 7,313 tok/s (`Hy-MT3-1.8B`) and 7,097 tok/s (`Index-Translate-2B`) with 0 B register spill and 86–94% memory roofline utilization on P102-100 / GTX 10-series / Tesla P40.
 
 ## 🧱 GPU Systems Design Topics For Interview Prep
 
