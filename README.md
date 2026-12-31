@@ -121,6 +121,7 @@
 - **FlashAttention**, **FlashConv** — Kernel optimization techniques for transformers.
 - **DeepSpeed**, **FSDP**, **Megatron-LM** — Distributed training systems.
 - **[NoctHost Ollama GPU benchmark](https://nocthost.com/gpu-llm-speed)** - Measured token generation rates on RTX 4000 Ada and L4, with methodology and downloadable CSV data.
+- **[quantized.uk](https://quantized.uk/benchmarks/)** - Independent llama.cpp benchmarks on 10 consumer GeForce GPUs (RTX 3060 12G to RTX 5090) and a Colab Tesla T4, with published methodology and CC BY 4.0 JSON data; also a free local LLM VRAM calculator and launch-command generator.
 
 ## 🧱 GPU Systems Design Topics For Interview Prep
 
